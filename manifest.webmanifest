@@ -1,0 +1,9 @@
+{
+  "name": "TamiDeen Version 2.0",
+  "short_name": "TamiDeen",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0e1713",
+  "theme_color": "#07533f",
+  "description": "TamiDeen Islamic worship and knowledge platform"
+}
